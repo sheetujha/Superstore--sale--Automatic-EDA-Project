@@ -41,3 +41,6 @@ This project helped identify sales trends, profit patterns, loss-making records 
 
 ## Author
 Data Science Portfolio Project
+## View Live EDA Report
+
+[Click here to view the Interactive EDA Report](https://sheetujha.github.io/Superstore--sale--Automatic-EDA-Project/Superstore_EDA_Report%20(1).html)
